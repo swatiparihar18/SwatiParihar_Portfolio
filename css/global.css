@@ -5,22 +5,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
 
 :root {
-  --bg:        #04060d;
-  --bg2:       #080c16;
-  --bg3:       #0d1220;
-  --surface:   rgba(255,255,255,0.03);
-  --surface2:  rgba(255,255,255,0.06);
-  --border:    rgba(255,255,255,0.07);
-  --border2:   rgba(255,255,255,0.12);
-  --text:      #e2e8f6;
-  --text2:     #8892a4;
-  --muted:     #4a5568;
-  --accent:    #00d4ff;
-  --accent2:   #7c3aed;
-  --accent3:   #10b981;
+  /* Light theme: white + pink + aqua splash */
+  --bg:        #ffffff;
+  --bg2:       #fff7fb;
+  --bg3:       #f2fbfb;
+  --surface:   rgba(255,255,255,0.85);
+  --surface2:  #ffffff;
+  --border:    rgba(30,41,59,0.08);
+  --border2:   rgba(30,41,59,0.14);
+  --text:      #1e293b;
+  --text2:     #5b6474;
+  --muted:     #94a3b8;
+  --accent:    #db2777;
+  --accent2:   #2bb3b8;
+  --accent3:   #0f9f7a;
   --accentRed: #ef4444;
-  --glow:      rgba(0,212,255,0.25);
-  --glow2:     rgba(124,58,237,0.2);
+  --glow:      rgba(219,39,119,0.18);
+  --glow2:     rgba(43,179,184,0.2);
   --font-head: 'Space Grotesk', sans-serif;
   --font-body: 'Space Grotesk', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
@@ -90,11 +91,11 @@ nav {
   padding: 1rem 2.5rem;
   display: flex; align-items: center; justify-content: space-between;
   backdrop-filter: blur(24px);
-  background: rgba(4,6,13,.8);
+  background: rgba(255,255,255,.88);
   border-bottom: 1px solid var(--border);
   transition: var(--transition);
 }
-nav.scrolled { box-shadow: 0 4px 40px rgba(0,0,0,.6); }
+nav.scrolled { box-shadow: 0 4px 40px rgba(30,41,59,0.15); }
 
 .nav-logo {
   font-family: var(--font-head);
@@ -198,7 +199,7 @@ nav.scrolled { box-shadow: 0 4px 40px rgba(0,0,0,.6); }
   transition: var(--transition);
   box-shadow: 0 0 32px var(--glow);
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 48px var(--glow); background: #33ddff; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 48px var(--glow); background: #be185d; }
 
 .btn-outline {
   display: inline-flex; align-items: center; gap: .5rem;

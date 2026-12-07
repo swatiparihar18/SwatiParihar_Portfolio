@@ -14,8 +14,8 @@
 .page-badge {
   display: inline-flex; align-items: center; gap: .5rem;
   padding: .3rem 1rem;
-  border: 1px solid rgba(0,212,255,.25); border-radius: 999px;
-  background: rgba(0,212,255,.06);
+  border: 1px solid rgba(219,39,119,.25); border-radius: 999px;
+  background: rgba(219,39,119,.06);
   font-family: var(--font-mono); font-size: .7rem; letter-spacing: .15em;
   color: var(--accent); text-transform: uppercase; margin-bottom: 1.5rem;
   animation: fadeUp .6s ease both;
@@ -32,16 +32,16 @@
 /* FEATURED PROJECT */
 .featured-project {
   margin-bottom: 4rem;
-  border: 1px solid rgba(0,212,255,.25);
+  border: 1px solid rgba(219,39,119,.25);
   border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, rgba(0,212,255,.05), rgba(124,58,237,.05));
+  background: linear-gradient(135deg, rgba(219,39,119,.05), rgba(43,179,184,.05));
   overflow: hidden;
   animation: fadeUp .6s .25s ease both;
   transition: var(--transition);
 }
 .featured-project:hover {
-  border-color: rgba(0,212,255,.4);
-  box-shadow: 0 24px 80px rgba(0,0,0,.5), 0 0 40px var(--glow);
+  border-color: rgba(219,39,119,.4);
+  box-shadow: 0 24px 80px rgba(30,41,59,0.125), 0 0 40px var(--glow);
   transform: translateY(-4px);
 }
 .fp-inner {
@@ -49,14 +49,14 @@
 }
 .fp-visual {
   height: 280px; position: relative; overflow: hidden;
-  background: linear-gradient(135deg, #0d2137, #060d1a);
+  background: linear-gradient(135deg, #fde4ef, #dcf4f4);
   display: flex; align-items: center; justify-content: center;
 }
-.fp-visual-icon { font-size: 5rem; filter: drop-shadow(0 0 30px rgba(0,212,255,.4)); }
+.fp-visual-icon { font-size: 5rem; filter: drop-shadow(0 0 30px rgba(219,39,119,.4)); }
 .fp-visual-grid {
   position: absolute; inset: 0; opacity: .15;
-  background-image: linear-gradient(rgba(0,212,255,.3) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(0,212,255,.3) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(219,39,119,.3) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(219,39,119,.3) 1px, transparent 1px);
   background-size: 30px 30px;
 }
 .fp-content { padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; }
@@ -90,8 +90,8 @@
   overflow: hidden; transition: var(--transition);
 }
 .project-card:hover {
-  transform: translateY(-6px); border-color: rgba(0,212,255,.3);
-  box-shadow: 0 24px 64px rgba(0,0,0,.5), 0 0 30px rgba(0,212,255,.1);
+  transform: translateY(-6px); border-color: rgba(219,39,119,.3);
+  box-shadow: 0 24px 64px rgba(30,41,59,0.125), 0 0 30px rgba(219,39,119,.1);
 }
 .pc-header {
   height: 130px; position: relative; overflow: hidden;
@@ -103,11 +103,11 @@
 .project-card:hover .pc-header-bg { transform: scale(1.06); }
 .pc-grid-overlay {
   position: absolute; inset: 0; opacity: .1;
-  background-image: linear-gradient(rgba(255,255,255,.2) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(255,255,255,.2) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(219,39,119,0.12) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(219,39,119,0.12) 1px, transparent 1px);
   background-size: 20px 20px;
 }
-.pc-icon { font-size: 2.6rem; position: relative; z-index: 1; filter: drop-shadow(0 0 14px rgba(255,255,255,.2)); }
+.pc-icon { font-size: 2.6rem; position: relative; z-index: 1; filter: drop-shadow(0 0 14px rgba(219,39,119,0.12)); }
 
 .pc-status {
   position: absolute; top: 10px; right: 10px;
@@ -116,7 +116,7 @@
 }
 .status-live { background: rgba(16,185,129,.2); color: var(--accent3); border: 1px solid rgba(16,185,129,.3); }
 .status-progress { background: rgba(234,179,8,.15); color: #eab308; border: 1px solid rgba(234,179,8,.3); }
-.status-done { background: rgba(0,212,255,.1); color: var(--accent); border: 1px solid rgba(0,212,255,.2); }
+.status-done { background: rgba(219,39,119,.1); color: var(--accent); border: 1px solid rgba(219,39,119,.2); }
 
 .pc-body { padding: 1.6rem; }
 .pc-title { font-family: var(--font-head); font-size: 1.05rem; font-weight: 700; color: var(--text); margin-bottom: .5rem; }
@@ -132,7 +132,7 @@
 .proj-gh { border: 1px solid var(--border2); color: var(--text2); }
 .proj-gh:hover { border-color: var(--text); color: var(--text); }
 .proj-live {
-  background: linear-gradient(135deg, var(--accent), #7c3aed);
+  background: linear-gradient(135deg, var(--accent), #2bb3b8);
   color: var(--bg); border: none;
 }
 .proj-live:hover { box-shadow: 0 0 24px var(--glow); transform: translateY(-1px); }
@@ -225,7 +225,7 @@
         <!-- DeployHub -->
         <div class="project-card reveal" style="transition-delay:.0s">
           <div class="pc-header">
-            <div class="pc-header-bg" style="background:linear-gradient(135deg,#1a1240,#070a1e)"></div>
+            <div class="pc-header-bg" style="background:linear-gradient(135deg,#fde4ef,#dcf4f4)"></div>
             <div class="pc-grid-overlay"></div>
             <div class="pc-icon">🚀</div>
             <div class="pc-status status-progress">In Progress</div>
@@ -252,7 +252,7 @@
         <!-- 2-Tier Flask Application -->
         <div class="project-card reveal" style="transition-delay:.0s">
           <div class="pc-header">
-            <div class="pc-header-bg" style="background:linear-gradient(135deg,#0a1f30,#05111a)"></div>
+            <div class="pc-header-bg" style="background:linear-gradient(135deg,#fde4ef,#dcf4f4)"></div>
             <div class="pc-grid-overlay"></div>
             <div class="pc-icon">🐳</div>
             <div class="pc-status status-done">Deployed</div>
@@ -280,7 +280,7 @@
         <!-- CloudCart -->
         <div class="project-card reveal" style="transition-delay:.05s">
           <div class="pc-header">
-            <div class="pc-header-bg" style="background:linear-gradient(135deg,#0d2040,#060f1e)"></div>
+            <div class="pc-header-bg" style="background:linear-gradient(135deg,#fde4ef,#dcf4f4)"></div>
             <div class="pc-grid-overlay"></div>
             <div class="pc-icon">🛒</div>
             <div class="pc-status status-done">Deployed</div>
@@ -307,7 +307,7 @@
         <!-- AWS EC2 Web Server -->
         <div class="project-card reveal" style="transition-delay:.1s">
           <div class="pc-header">
-            <div class="pc-header-bg" style="background:linear-gradient(135deg,#1a0a30,#0a0518)"></div>
+            <div class="pc-header-bg" style="background:linear-gradient(135deg,#fde4ef,#dcf4f4)"></div>
             <div class="pc-grid-overlay"></div>
             <div class="pc-icon">☁️</div>
             <div class="pc-status status-done">Completed</div>
@@ -334,7 +334,7 @@
         <!-- TaskFlow CI/CD -->
         <div class="project-card reveal" style="transition-delay:.2s">
           <div class="pc-header">
-            <div class="pc-header-bg" style="background:linear-gradient(135deg,#2a1240,#100818)"></div>
+            <div class="pc-header-bg" style="background:linear-gradient(135deg,#fde4ef,#dcf4f4)"></div>
             <div class="pc-grid-overlay"></div>
             <div class="pc-icon">🔄</div>
             <div class="pc-status status-done">Completed</div>

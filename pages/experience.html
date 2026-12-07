@@ -14,8 +14,8 @@
 .page-badge {
   display: inline-flex; align-items: center; gap: .5rem;
   padding: .3rem 1rem;
-  border: 1px solid rgba(0,212,255,.25); border-radius: 999px;
-  background: rgba(0,212,255,.06);
+  border: 1px solid rgba(219,39,119,.25); border-radius: 999px;
+  background: rgba(219,39,119,.06);
   font-family: var(--font-mono); font-size: .7rem; letter-spacing: .15em;
   color: var(--accent); text-transform: uppercase; margin-bottom: 1.5rem;
   animation: fadeUp .6s ease both;
@@ -68,7 +68,7 @@
 }
 .contact-link:hover {
   border-color: var(--accent); transform: translateX(6px);
-  box-shadow: 0 8px 32px rgba(0,0,0,.3);
+  box-shadow: 0 8px 32px rgba(30,41,59,0.075);
 }
 .cl-icon {
   width: 42px; height: 42px; border-radius: 10px; flex-shrink: 0;
@@ -76,7 +76,7 @@
   display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
   transition: var(--transition);
 }
-.contact-link:hover .cl-icon { background: rgba(0,212,255,.12); border-color: var(--accent); }
+.contact-link:hover .cl-icon { background: rgba(219,39,119,.12); border-color: var(--accent); }
 .cl-info {}
 .cl-label {
   font-family: var(--font-mono); font-size: .65rem; letter-spacing: .1em;
@@ -115,14 +115,14 @@
 }
 .form-control::placeholder { color: var(--muted); }
 .form-control:focus {
-  border-color: var(--accent); background: rgba(0,212,255,.04);
-  box-shadow: 0 0 0 3px rgba(0,212,255,.1);
+  border-color: var(--accent); background: rgba(219,39,119,.04);
+  box-shadow: 0 0 0 3px rgba(219,39,119,.1);
 }
 textarea.form-control { resize: vertical; min-height: 120px; }
 
 .btn-submit {
   width: 100%; padding: 1rem;
-  background: linear-gradient(135deg, var(--accent), #7c3aed);
+  background: linear-gradient(135deg, var(--accent), #2bb3b8);
   border: none; border-radius: var(--radius);
   color: var(--bg); font-family: var(--font-head); font-size: .95rem; font-weight: 700;
   cursor: pointer; transition: var(--transition); letter-spacing: .02em;
