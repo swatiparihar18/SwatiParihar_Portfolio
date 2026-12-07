@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Contact – Swati Parihar</title>
+<title>Experience – Swati Parihar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
@@ -141,7 +141,12 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 .success-sub { color: var(--text2); font-size: .9rem; }
 
 @media (max-width: 900px) { .contact-layout { grid-template-columns: 1fr; gap: 3rem; } }
-@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .form-card { padding: 1.5rem; } }
+@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .form-card { padding: 1.5rem; } .exp-card { padding: 1.5rem !important; } }
+.tag {
+  padding: .25rem .7rem; border-radius: 999px;
+  font-size: .72rem; border: 1px solid var(--border2); color: var(--text2);
+  font-family: var(--font-mono); letter-spacing: .04em;
+}
 </style>
 </head>
 <body>
@@ -177,40 +182,32 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 <div class="page-wrapper">
   <section class="contact-page">
     <div class="container">
-      <div class="page-badge">✉️ Experience</div>
-      <section id="experience" style="padding: 60px 20px; font-family: Arial, sans-serif; background: #0f0f0f; color: #fff;">
-  <div style="max-width: 900px; margin: auto;">
+      <div class="page-badge">💼 Experience</div>
+      <h1 class="page-title">Where I've <span>Worked</span></h1>
+      <p class="page-sub">Hands-on DevOps work on real production cloud infrastructure.</p>
 
-    <div style="background: #1c1c1c; padding: 25px; border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.5);">
+      <div class="exp-card" style="margin-top:3rem; max-width:900px; padding:2.25rem; border:1px solid var(--border2); border-radius:var(--radius-lg); background:var(--surface); backdrop-filter:blur(14px);">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 1.5rem; align-items:baseline;">
+          <h3 style="font-family:var(--font-head); font-size:1.35rem; color:var(--text);">DevOps Engineer Intern</h3>
+          <span style="font-family:var(--font-mono); font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent);">May 2026 – Present · Onsite</span>
+        </div>
+        <p style="color:var(--text2); margin:.35rem 0 1.5rem;">Success Ladder Technologies Pvt. Ltd. (SLT)</p>
 
-      <h3 style="margin-bottom: 5px;">
-        Success Ladder Technologies Pvt. Ltd. (SLT)
-      </h3>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:.9rem; color:var(--text2); line-height:1.7; font-size:.92rem;">
+          <li><strong style="color:var(--text);">☁️ Cloud infrastructure:</strong> Manage and monitor production Linux VMs on Microsoft Azure: sizing, network security groups, backups and cost-reduction reviews.</li>
+          <li><strong style="color:var(--text);">🔄 CI/CD:</strong> Set up a self-hosted GitHub Actions runner and built push-to-deploy pipelines that use OIDC (no stored passwords) with a just-in-time firewall rule. Maintain Jenkins jobs for Next.js apps.</li>
+          <li><strong style="color:var(--text);">🌐 Cloudflare:</strong> Manage DNS, Cloudflare Pages custom domains and Workers Builds for client websites, and migrate sites and domains between accounts.</li>
+          <li><strong style="color:var(--text);">🚀 App hosting:</strong> Deploy and run Node.js / Next.js apps with PM2 behind an Nginx reverse proxy, and host WordPress sites on Linux servers.</li>
+          <li><strong style="color:var(--text);">🚨 Incident response:</strong> Diagnosed a production outage caused by memory exhaustion, restored service, and added swap and PM2 auto-restart to prevent repeats.</li>
+          <li><strong style="color:var(--text);">🛡️ Security:</strong> Hardened server SSH access and set up fail2ban against brute-force attacks.</li>
+        </ul>
 
-      <p style="margin: 0; font-weight: bold; color: #00d4ff;">
-        DevOps Engineer Intern
-      </p>
-
-      <p style="margin: 5px 0; font-style: italic;">
-        Onsite | May 2026 – Present
-      </p>
-
-      <ul style="margin-top: 15px; line-height: 1.8;">
-        <li>Selected as a DevOps Engineer Intern in the Software Development Department for a 3-month internship program.</li>
-
-        <li>Working on DevOps practices including CI/CD pipeline automation and deployment workflows.</li>
-
-        <li>Gaining hands-on experience with tools like Jenkins, Git, Linux, and version control systems.</li>
-
-        <li>Collaborating with development teams to support build, integration, and release processes.</li>
-
-        <li>Following company standards, discipline, and software development lifecycle practices.</li>
-      </ul>
-
+        <div style="display:flex; flex-wrap:wrap; gap:.4rem; margin-top:1.75rem;">
+          <span class="tag">Azure</span><span class="tag">Cloudflare</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Linux</span><span class="tag">Nginx</span><span class="tag">PM2</span><span class="tag">WordPress</span><span class="tag">Bash</span>
+        </div>
+      </div>
     </div>
-
-  </div>
-</section>     
+  </section>
 </div>
 
 <footer>

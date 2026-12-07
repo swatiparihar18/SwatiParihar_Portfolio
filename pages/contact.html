@@ -274,13 +274,13 @@ Whether you have an opportunity, project, or just want to connect, I'd love to h
               <label>Message</label>
               <textarea class="form-control" id="fmessage" placeholder="Tell me about the opportunity, project, or how we can work together..."></textarea>
             </div>
-            <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">Send Message →</button>
+            <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">Open in Email App →</button>
           </div>
 
           <div class="form-success" id="formSuccess">
             <div class="success-icon">✅</div>
-            <div class="success-title">Message Sent!</div>
-            <div class="success-sub">Thanks for reaching out, I'll get back to you shortly.</div>
+            <div class="success-title">Almost there!</div>
+            <div class="success-sub">Your email app should have opened with the message ready. Just press <strong>Send</strong> there.<br/>Nothing opened? Email me directly at <a href="mailto:swatiparihar577@gmail.com">swatiparihar577@gmail.com</a>.</div>
           </div>
         </div>
 
@@ -319,13 +319,15 @@ function handleSubmit() {
     return;
   }
 
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
+  // GitHub Pages is a static host (no backend), so the form opens the
+  // visitor's email app with everything pre-filled instead of pretending to send.
+  const body = `${msg}\n\n---\nFrom: ${name}\nReply to: ${email}`;
+  window.location.href = 'mailto:swatiparihar577@gmail.com'
+    + '?subject=' + encodeURIComponent(subject)
+    + '&body=' + encodeURIComponent(body);
 
-  setTimeout(() => {
-    document.getElementById('formContent').style.display = 'none';
-    document.getElementById('formSuccess').classList.add('show');
-  }, 1600);
+  document.getElementById('formContent').style.display = 'none';
+  document.getElementById('formSuccess').classList.add('show');
 }
 </script>
 </body>
